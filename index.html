@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08172b" />
+    <meta name="description" content="Aanjana Trading Company. Industrial and construction supplies. Our new website is coming soon." />
+    <title>Aanjana Trading Company | Coming Soon</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+      :root { --night:#07162a; --navy:#0b2f59; --steel:#9aaec2; --mist:#e6edf4; --orange:#ff5a0a; --line:rgba(210,227,241,.14); }
+      * { box-sizing:border-box; } html { background:var(--night); } body { min-width:320px; margin:0; color:var(--mist); background:var(--night); font-family:Manrope,sans-serif; } a { color:inherit; }
+      .site-shell { min-height:100dvh; position:relative; overflow:hidden; background:radial-gradient(circle at 84% 24%,#123d6d 0,transparent 21rem),radial-gradient(circle at 93% 94%,rgba(255,90,10,.15) 0,transparent 24rem),var(--night); }
+      .site-shell::before { content:''; position:absolute; inset:0; pointer-events:none; opacity:.62; background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px); background-size:74px 74px; mask-image:linear-gradient(115deg,transparent 0 35%,#000 64%); }
+      .site-shell::after { content:''; position:absolute; width:min(54vw,900px); height:1px; right:-12vw; top:42%; transform:rotate(-38deg); background:linear-gradient(90deg,transparent,var(--orange),transparent); box-shadow:0 22px 0 rgba(255,90,10,.12); }
+      .wrap { width:min(1440px,calc(100% - 64px)); margin:0 auto; position:relative; z-index:1; }
+      header { min-height:142px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); }
+      .brand { display:inline-flex; width:178px; align-items:center; text-decoration:none; }
+      .brand img { display:block; width:178px; height:auto; mix-blend-mode:screen; }
+      .status { display:flex; align-items:center; gap:11px; color:var(--steel); font:500 10px/1 'DM Mono',monospace; letter-spacing:.16em; text-transform:uppercase; }
+      .status::before { content:''; width:8px; height:8px; border-radius:50%; background:var(--orange); box-shadow:0 0 0 5px rgba(255,90,10,.14),0 0 18px var(--orange); }
+      main { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(360px,.85fr); gap:clamp(44px,7vw,132px); align-items:center; min-height:calc(100dvh - 212px); padding:64px 0; }
+      .intro { padding:32px 0; animation:rise .9s cubic-bezier(.22,.8,.2,1) both; }
+      .kicker { margin:0 0 22px; color:#ff8f58; font:500 11px/1 'DM Mono',monospace; letter-spacing:.18em; text-transform:uppercase; }.kicker::before { content:'01'; color:var(--orange); margin-right:15px; }
+      h1 { max-width:780px; margin:0; font:600 clamp(64px,8.3vw,142px)/.83 'Barlow Condensed',sans-serif; letter-spacing:-.042em; text-transform:uppercase; } h1 em { color:var(--orange); font-style:normal; }
+      .lead { max-width:530px; margin:30px 0 0; color:#afc0d2; font-size:clamp(16px,1.35vw,19px); line-height:1.75; }
+      .signal { display:flex; gap:18px; margin-top:52px; padding-top:22px; border-top:1px solid var(--line); color:var(--steel); font:500 10px/1.5 'DM Mono',monospace; letter-spacing:.11em; text-transform:uppercase; }.signal span:first-child { color:var(--orange); }
+      .right-stack { display:grid; gap:18px; animation:rise 1s .12s cubic-bezier(.22,.8,.2,1) both; }
+      .panel-shell { padding:8px; background:rgba(193,215,235,.07); border:1px solid rgba(214,232,247,.16); border-radius:3px; box-shadow:inset 0 1px 0 rgba(255,255,255,.08); }
+      .panel { position:relative; overflow:hidden; padding:clamp(28px,3vw,42px); background:linear-gradient(135deg,rgba(15,48,85,.88),rgba(5,20,39,.96)); border:1px solid rgba(225,238,248,.13); border-radius:1px; }.panel::after { content:''; width:130px; height:130px; position:absolute; right:-67px; bottom:-68px; border:1px solid rgba(255,90,10,.5); transform:rotate(45deg); }
+      .panel-label { display:flex; justify-content:space-between; align-items:center; color:#ff9b69; font:500 10px/1 'DM Mono',monospace; letter-spacing:.14em; text-transform:uppercase; }.panel-label span:last-child { color:#91a9bf; }
+      h2 { margin:30px 0 17px; font:600 clamp(32px,3vw,47px)/.94 'Barlow Condensed',sans-serif; letter-spacing:-.015em; text-transform:uppercase; }.panel-copy { max-width:390px; margin:0; color:#aec0d3; font-size:14px; line-height:1.7; }
+      .categories { margin:31px -42px -42px; display:grid; grid-template-columns:repeat(2,1fr); border-top:1px solid var(--line); }.categories span { min-height:57px; display:flex; align-items:center; padding:12px 20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); color:#dbe7f1; font:500 10px/1.35 'DM Mono',monospace; letter-spacing:.07em; text-transform:uppercase; }.categories span:nth-child(even) { border-right:0; }
+      .contact-panel { padding:25px 27px; display:grid; grid-template-columns:auto 1fr; column-gap:22px; row-gap:15px; background:rgba(6,21,40,.72); border:1px solid var(--line); border-radius:2px; }.contact-title { grid-row:span 3; display:flex; align-items:flex-start; padding-top:4px; color:var(--orange); font:500 10px/1.35 'DM Mono',monospace; letter-spacing:.14em; text-transform:uppercase; writing-mode:vertical-rl; transform:rotate(180deg); }.contact-link { color:#f0f5fa; text-decoration:none; font-size:13px; font-weight:700; line-height:1.45; transition:color .5s cubic-bezier(.22,.8,.2,1); }.contact-link:hover,.contact-link:focus-visible { color:var(--orange); }.contact-address { color:#91a9bf; font-size:12px; line-height:1.6; }
+      footer { display:flex; justify-content:space-between; align-items:center; min-height:70px; border-top:1px solid var(--line); color:#7890a8; font:500 10px/1 'DM Mono',monospace; letter-spacing:.09em; text-transform:uppercase; }footer strong { color:#e1edf6; font-weight:500; }
+      @keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } } @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; } }
+      @media (max-width:800px) { .wrap { width:min(100% - 40px,620px); } header { min-height:116px; }.brand { width:142px; }.brand img { width:142px; }.status { font-size:8px; letter-spacing:.1em; } main { display:block; min-height:auto; padding:52px 0 40px; }.intro { padding-top:0; }.signal { margin-top:38px; }.right-stack { margin-top:48px; }.categories { margin:28px -28px -28px; }.panel { padding:28px; }footer { align-items:flex-start; flex-direction:column; justify-content:center; gap:9px; padding:18px 0; line-height:1.45; } }
+      @media (max-width:440px) { .wrap { width:min(100% - 32px,620px); }.status { max-width:118px; text-align:right; line-height:1.5; }h1 { font-size:clamp(58px,20vw,86px); }.categories { grid-template-columns:1fr; }.categories span { border-right:0; }.contact-panel { padding:22px 18px; column-gap:15px; } }
+    </style>
+  </head>
+  <body>
+    <div class="site-shell"><div class="wrap">
+      <header><a class="brand" href="/" aria-label="Aanjana Trading Company home"><img src="Aanjana%20Trading%20Company%20Logo.png" alt="Aanjana Trading Company" /></a><div class="status">Digital presence / under construction</div></header>
+      <main>
+        <section class="intro" aria-labelledby="page-title"><p class="kicker">Aanjana Trading Company</p><h1 id="page-title">Precision<br />supply.<br /><em>Coming soon.</em></h1><p class="lead">A refined sourcing experience for the industrial and construction materials that keep ambitious projects moving forward.</p><div class="signal"><span>Ahmedabad, Gujarat</span><span>Quality products / Reliable supply / Timely delivery</span></div></section>
+        <aside class="right-stack" aria-label="Company information">
+          <div class="panel-shell"><section class="panel"><div class="panel-label"><span>Supply desk</span><span>01 / 02</span></div><h2>Built for the work that matters.</h2><p class="panel-copy">While we build our new online home, our team remains ready to source, quote and deliver for your next requirement.</p><div class="categories" aria-label="Product categories"><span>MS & steel</span><span>Hardware & fasteners</span><span>Safety equipment</span><span>Electrical</span><span>Packaging</span><span>Tools & power tools</span></div></section></div>
+          <section class="contact-panel" aria-label="Contact Aanjana Trading Company"><div class="contact-title">Contact</div><a class="contact-link" href="tel:+917665756027">+91 76657 56027 &nbsp; / &nbsp; +91 88244 27829</a><a class="contact-link" href="mailto:aanjanatrading111@gmail.com">aanjanatrading111@gmail.com</a><address class="contact-address">Survey No. 917/1, Motipura, Village Bol,<br />Sanand GIDC, Ahmedabad, Gujarat 382110</address></section>
+        </aside>
+      </main>
+      <footer><span>© 2026 Aanjana Trading Company</span><span><strong>Your trust.</strong> Our business.</span></footer>
+    </div></div>
+  </body>
+</html>
